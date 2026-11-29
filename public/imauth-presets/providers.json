@@ -66,9 +66,45 @@
       "guide_steps": [
         {
           "text": {
-            "zh_CN": "凭证已捕获。建议稍后在应用后台为该应用开通所需权限并发布版本，以启用完整 IM 能力。",
-            "zh_HK": "憑證已捕獲。建議稍後在應用後台為該應用開通所需權限並發布版本，以啟用完整 IM 能力。",
-            "en_US": "Credentials captured. Later, grant the required permissions and publish the app version in the console to enable full IM features."
+            "zh_CN": "添加应用能力：在「添加应用能力」页找到「机器人」卡片并点击「添加」——TokenMate 需要以机器人身份收发 IM 消息",
+            "zh_HK": "添加應用能力：在「添加應用能力」頁找到「機器人」卡片並點擊「添加」",
+            "en_US": "Add app capability: on 'Add app capability' page, find the 'Bot' card and click 'Add' — TokenMate sends/receives IM messages as a bot"
+          }
+        },
+        {
+          "text": {
+            "zh_CN": "配置事件订阅：在「事件与回调」页点击「添加事件」，搜索并添加「接收消息 im.message.receive_v1」，订阅方式务必选择「使用长连接接收事件」（TokenMate 使用长连接，无需回调地址）",
+            "zh_HK": "配置事件訂閱：在「事件與回調」頁點擊「添加事件」，搜索並添加「接收消息 im.message.receive_v1」，訂閱方式務必選擇「使用長連接接收事件」",
+            "en_US": "Event subscription: on 'Events & callbacks' page, click 'Add event', search and add 'im.message.receive_v1', and choose 'Use long connection to receive events' (TokenMate uses long connection; no callback URL needed)"
+          }
+        },
+        {
+          "text": {
+            "zh_CN": "开通权限：在「权限管理」页搜索框逐个搜索并开通以下权限：im:message:send_as_bot（发送消息）、im:message.p2p.msg:readonly（接收单聊消息）、contact:contact.base:readonly（通讯录只读，组织架构同步必需）",
+            "zh_HK": "開通權限：在「權限管理」頁搜索框逐個搜索並開通以下權限：im:message:send_as_bot、im:message.p2p.msg:readonly、contact:contact.base:readonly（組織架構同步必需）",
+            "en_US": "Grant scopes: on 'Permissions' page, search and enable: im:message:send_as_bot, im:message.p2p.msg:readonly, contact:contact.base:readonly (required for org sync)"
+          },
+          "highlight_selector": "input[placeholder*='im:chat:read']"
+        },
+        {
+          "text": {
+            "zh_CN": "（可选，审批功能）如需在 IM 内走额度审批：在「权限管理」页搜索并开通 approval 相关只读权限（approval:approval:readonly），并在「审批」后台创建「临时额度申请」「额度转让申请」两个审批定义，把审批 code 填入 TokenMate 渠道配置",
+            "zh_HK": "（可選，審批功能）如需在 IM 內走額度審批：開通 approval 相關只讀權限，並創建「臨時額度申請」「額度轉讓申請」兩個審批定義，把審批 code 填入 TokenMate 渠道配置",
+            "en_US": "(Optional, approvals) For in-IM quota approvals: enable approval readonly scopes, create the two approval definitions, and fill their codes into the TokenMate channel config"
+          }
+        },
+        {
+          "text": {
+            "zh_CN": "发布应用：在「版本管理与发布」页点击「创建版本」，填写版本号与更新说明，可用范围选择需要的成员范围，提交发布（企业管理员审核通过后生效）",
+            "zh_HK": "發布應用：在「版本管理與發布」頁點擊「創建版本」，填寫版本號與更新說明，可用範圍選擇需要的成員範圍，提交發布（管理員審核通過後生效）",
+            "en_US": "Publish: on 'Versions & release' page click 'Create version', fill version number and notes, set availability scope, and submit for release (takes effect after admin approval)"
+          }
+        },
+        {
+          "text": {
+            "zh_CN": "发布审核通过后，回到 TokenMate 完成配置确认。凭证已捕获无需再填；如审批 code 需要补充，可在渠道配置中编辑。",
+            "zh_HK": "發布審核通過後，回到 TokenMate 完成配置確認。憑證已捕獲無需再填；如審批 code 需要補充，可在渠道配置中編輯。",
+            "en_US": "Once approved, return to TokenMate to finish. Credentials are already captured; approval codes (if used) can be edited in the channel config later."
           }
         }
       ],
