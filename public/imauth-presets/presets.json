@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "providers": [
+    {
+      "id": "feishu",
+      "name": {
+        "zh_CN": "飞书",
+        "zh_HK": "飛書",
+        "en_US": "Feishu"
+      },
+      "entry_url": "https://open.feishu.cn/app",
+      "captures": [
+        {
+          "id": "app_id",
+          "label": {
+            "zh_CN": "App ID",
+            "zh_HK": "App ID",
+            "en_US": "App ID"
+          },
+          "mask_hint": "none",
+          "selectors": [".auth-info__appid .secret-code__code"],
+          "required": true
+        },
+        {
+          "id": "app_secret",
+          "label": {
+            "zh_CN": "App Secret",
+            "zh_HK": "App Secret",
+            "en_US": "App Secret"
+          },
+          "mask_hint": "secret",
+          "selectors": [".auth-info__secret .secret-code__code"],
+          "required": true,
+          "pre_click_selector": ".auth-info__secret .secret-code__btns .secret-code__btn:nth-child(1)"
+        }
+      ],
+      "steps": [],
+      "guide_steps": [
+        {
+          "text": {
+            "zh_CN": "点击「创建企业自建应用」按钮，新建一个专用于 TokenMate 的应用（不要复用已有应用）",
+            "zh_HK": "點擊「創建企業自建應用」按鈕，新建一個專用於 TokenMate 的應用（不要復用已有應用）",
+            "en_US": "Click 'Create Custom App' to create a new app dedicated to TokenMate (do not reuse an existing app)"
+          },
+          "highlight_selector": "[class*='data-test__create-app']"
+        },
+        {
+          "text": {
+            "zh_CN": "填写应用名（建议填 TokenMate）与描述，点击「创建」",
+            "zh_HK": "填寫應用名（建議填 TokenMate）與描述，點擊「創建」",
+            "en_US": "Fill in the app name (we suggest 'TokenMate') and description, then click 'Create'"
+          },
+          "highlight_selector": ".ud__modal input"
+        },
+        {
+          "text": {
+            "zh_CN": "创建完成后，在左侧导航打开「凭证与基础信息」页面，本页将自动提取 App ID 与 App Secret",
+            "zh_HK": "創建完成後，在左側導航打開「憑證與基礎信息」頁面，本頁將自動提取 App ID 與 App Secret",
+            "en_US": "After creation, open 'Credentials & Basic Info' in the left nav; this page's App ID and App Secret will be captured automatically"
+          }
+        }
+      ],
+      "validate": {
+        "page_url_includes": ["/baseinfo"]
+      }
+    }
+  ]
+}
