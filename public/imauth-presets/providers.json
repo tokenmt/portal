@@ -34,33 +34,32 @@
           "selectors": [
             ".auth-info__secret .secret-code__code"
           ],
-          "required": true,
-          "pre_click_selector": ".auth-info__secret .secret-code__btns .secret-code__btn:nth-child(1)"
+          "required": true
         }
       ],
       "steps": [
         {
           "text": {
-            "zh_CN": "点击「创建企业自建应用」按钮，新建一个专用于 TokenMate 的应用（不要复用已有应用）",
-            "zh_HK": "點擊「創建企業自建應用」按鈕，新建一個專用於 TokenMate 的應用（不要復用已有應用）",
-            "en_US": "Click 'Create Custom App' to create a new app dedicated to TokenMate (do not reuse an existing app)"
+            "zh_CN": "创建一个新应用，或选择一个已有的应用：点击「创建企业自建应用」新建（建议填 TokenMate），或点击列表中的已有应用进入",
+            "zh_HK": "創建一個新應用，或選擇一個已有的應用：點擊「創建企業自建應用」新建（建議填 TokenMate），或點擊列表中的已有應用進入",
+            "en_US": "Create a new app or pick an existing one: click 'Create Custom App' (we suggest naming it TokenMate), or click an existing app in the list"
           },
           "highlight_selector": "[class*='data-test__create-app']"
         },
         {
           "text": {
-            "zh_CN": "填写应用名（建议填 TokenMate）与描述，点击「创建」",
-            "zh_HK": "填寫應用名（建議填 TokenMate）與描述，點擊「創建」",
-            "en_US": "Fill in the app name (we suggest 'TokenMate') and description, then click 'Create'"
-          },
-          "highlight_selector": ".ud__modal input"
+            "zh_CN": "在应用左侧导航打开「凭证与基础信息」页面——本页会自动读取 App ID",
+            "zh_HK": "在應用左側導航打開「憑證與基礎信息」頁面——本頁會自動讀取 App ID",
+            "en_US": "Open 'Credentials & Basic Info' in the app's left nav — App ID is captured automatically from this page"
+          }
         },
         {
           "text": {
-            "zh_CN": "创建完成后，在左侧导航打开「凭证与基础信息」页面，本页将自动提取 App ID 与 App Secret",
-            "zh_HK": "創建完成後，在左側導航打開「憑證與基礎信息」頁面，本頁將自動提取 App ID 與 App Secret",
-            "en_US": "After creation, open 'Credentials & Basic Info' in the left nav; this page's App ID and App Secret will be captured automatically"
-          }
+            "zh_CN": "读取 App Secret：点击 App Secret 旁的小眼睛图标显示明文（或点击复制按钮），读取完成后会自动回到 TokenMate",
+            "zh_HK": "讀取 App Secret：點擊 App Secret 旁的小眼睛圖標顯示明文（或點擊複製按鈕），讀取完成後會自動回到 TokenMate",
+            "en_US": "Read the App Secret: click the eye icon next to it to reveal (or the copy button). You'll be returned to TokenMate automatically when captured"
+          },
+          "highlight_selector": ".auth-info__secret"
         }
       ],
       "guide_steps": [
