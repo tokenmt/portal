@@ -18,7 +18,9 @@
             "en_US": "App ID"
           },
           "mask_hint": "none",
-          "selectors": [".auth-info__appid .secret-code__code"],
+          "selectors": [
+            ".auth-info__appid .secret-code__code"
+          ],
           "required": true
         },
         {
@@ -29,39 +31,81 @@
             "en_US": "App Secret"
           },
           "mask_hint": "secret",
-          "selectors": [".auth-info__secret .secret-code__code"],
+          "selectors": [
+            ".auth-info__secret .secret-code__code"
+          ],
           "required": true,
-          "pre_click_selector": ".auth-info__secret .secret-code__btns .secret-code__btn:nth-child(1)"
+          "pre_click_selector": ".auth-info__secret .secret-code__btns .secret-code__btn:nth-child(2)"
         }
       ],
-      "steps": [],
-      "guide_steps": [
+      "steps": [
         {
           "text": {
-            "zh_CN": "点击「创建企业自建应用」按钮，新建一个专用于 TokenMate 的应用（不要复用已有应用）",
-            "zh_HK": "點擊「創建企業自建應用」按鈕，新建一個專用於 TokenMate 的應用（不要復用已有應用）",
-            "en_US": "Click 'Create Custom App' to create a new app dedicated to TokenMate (do not reuse an existing app)"
+            "zh_CN": "创建一个新应用，或选择一个已有的应用：点击「创建企业自建应用」新建（建议填 TokenMate），或点击列表中的已有应用进入",
+            "zh_HK": "創建一個新應用，或選擇一個已有的應用：點擊「創建企業自建應用」新建（建議填 TokenMate），或點擊列表中的已有應用進入",
+            "en_US": "Create a new app or pick an existing one: click 'Create Custom App' (we suggest naming it TokenMate), or click an existing app in the list"
           },
           "highlight_selector": "[class*='data-test__create-app']"
         },
         {
           "text": {
-            "zh_CN": "填写应用名（建议填 TokenMate）与描述，点击「创建」",
-            "zh_HK": "填寫應用名（建議填 TokenMate）與描述，點擊「創建」",
-            "en_US": "Fill in the app name (we suggest 'TokenMate') and description, then click 'Create'"
+            "zh_CN": "添加应用能力：在「添加应用能力」页找到「机器人」卡片并点击「添加」——TokenMate 需要以机器人身份收发 IM 消息",
+            "zh_HK": "添加應用能力：在「添加應用能力」頁找到「機器人」卡片並點擊「添加」",
+            "en_US": "Add app capability: on 'Add app capability' page, find the 'Bot' card and click 'Add' — TokenMate sends/receives IM messages as a bot"
           },
-          "highlight_selector": ".ud__modal input"
+          "url_includes": "/capability"
         },
         {
           "text": {
-            "zh_CN": "创建完成后，在左侧导航打开「凭证与基础信息」页面，本页将自动提取 App ID 与 App Secret",
-            "zh_HK": "創建完成後，在左側導航打開「憑證與基礎信息」頁面，本頁將自動提取 App ID 與 App Secret",
-            "en_US": "After creation, open 'Credentials & Basic Info' in the left nav; this page's App ID and App Secret will be captured automatically"
-          }
+            "zh_CN": "配置事件订阅：点击「添加事件」，搜索并添加「接收消息 im.message.receive_v1」，订阅方式务必选择「使用长连接接收事件」（TokenMate 使用长连接，无需回调地址）",
+            "zh_HK": "配置事件訂閱：點擊「添加事件」，搜索並添加「接收消息 im.message.receive_v1」，訂閱方式務必選擇「使用長連接接收事件」",
+            "en_US": "Event subscription: click 'Add event', search and add 'im.message.receive_v1', and choose 'Use long connection to receive events' (TokenMate uses long connection; no callback URL needed)"
+          },
+          "url_includes": "/event"
+        },
+        {
+          "text": {
+            "zh_CN": "开通权限：在搜索框逐个搜索并开通：im:message:send_as_bot（发送消息）、im:message.p2p.msg:readonly（接收单聊消息）、contact:contact.base:readonly（通讯录只读，组织架构同步必需）。如需 IM 内额度审批，另开通 approval 相关只读权限",
+            "zh_HK": "開通權限：在搜索框逐個搜索並開通：im:message:send_as_bot、im:message.p2p.msg:readonly、contact:contact.base:readonly（組織架構同步必需）。如需 IM 內額度審批，另開通 approval 相關只讀權限",
+            "en_US": "Grant scopes via the search box: im:message:send_as_bot, im:message.p2p.msg:readonly, contact:contact.base:readonly (required for org sync). For in-IM approvals, also enable approval readonly scopes"
+          },
+          "highlight_selector": "input[placeholder*='im:chat:read']",
+          "url_includes": "/auth"
+        },
+        {
+          "text": {
+            "zh_CN": "发布应用：在「版本管理与发布」页点击「创建版本」，填写版本号与更新说明，可用范围选择需要的成员范围，提交发布（企业管理员审核通过后生效）",
+            "zh_HK": "發布應用：在「版本管理與發布」頁點擊「創建版本」，填寫版本號與更新說明，可用範圍選擇需要的成員範圍，提交發布（管理員審核通過後生效）",
+            "en_US": "Publish: on 'Versions & release' page click 'Create version', fill version number and notes, set availability scope, and submit for release (takes effect after admin approval)"
+          },
+          "url_includes": "/version"
+        },
+        {
+          "text": {
+            "zh_CN": "复制 App ID：点击 App ID 旁的复制按钮（TokenMate 正在自动读取本页凭证）",
+            "zh_HK": "複製 App ID：點擊 App ID 旁的複製按鈕（TokenMate 正在自動讀取本頁憑證）",
+            "en_US": "Copy the App ID: click the copy button next to it (TokenMate is reading this page's credentials automatically)"
+          },
+          "highlight_selector": ".auth-info__appid .secret-code__btn",
+          "url_includes": "/baseinfo",
+          "capture_id": "app_id"
+        },
+        {
+          "text": {
+            "zh_CN": "复制 App Secret：先点击小眼睛图标显示明文，再点击复制按钮；完成后将自动返回 TokenMate",
+            "zh_HK": "複製 App Secret：先點擊小眼睛圖標顯示明文，再點擊複製按鈕；完成後將自動返回 TokenMate",
+            "en_US": "Copy the App Secret: click the eye icon to reveal, then the copy button; you'll be returned to TokenMate automatically"
+          },
+          "highlight_selector": ".auth-info__secret .secret-code__btn",
+          "url_includes": "/baseinfo",
+          "capture_id": "app_secret"
         }
       ],
+      "guide_steps": [],
       "validate": {
-        "page_url_includes": ["/baseinfo"]
+        "page_url_includes": [
+          "/baseinfo"
+        ]
       }
     }
   ]
