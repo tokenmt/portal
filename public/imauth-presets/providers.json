@@ -21,7 +21,8 @@
           "selectors": [
             ".auth-info__appid .secret-code__code"
           ],
-          "required": true
+          "required": true,
+          "click_selector": ".auth-info__appid .secret-code__btn"
         },
         {
           "id": "app_secret",
@@ -35,7 +36,7 @@
             ".auth-info__secret .secret-code__code"
           ],
           "required": true,
-          "pre_click_selector": ".auth-info__secret .secret-code__btns .secret-code__btn:nth-child(2)"
+          "click_selector": ".auth-info__secret .secret-code__btn"
         }
       ],
       "steps": [
@@ -82,9 +83,9 @@
         },
         {
           "text": {
-            "zh_CN": "复制 App ID：点击 App ID 旁的复制按钮（TokenMate 正在自动读取本页凭证）",
-            "zh_HK": "複製 App ID：點擊 App ID 旁的複製按鈕（TokenMate 正在自動讀取本頁憑證）",
-            "en_US": "Copy the App ID: click the copy button next to it (TokenMate is reading this page's credentials automatically)"
+            "zh_CN": "复制 App ID：点击 App ID 旁的复制按钮——点击复制即表示你授权 TokenMate 读取该凭证",
+            "zh_HK": "複製 App ID：點擊 App ID 旁的複製按鈕——點擊複製即表示你授權 TokenMate 讀取該憑證",
+            "en_US": "Copy the App ID: click the copy button next to it — clicking copy means you authorize TokenMate to read this credential"
           },
           "highlight_selector": ".auth-info__appid .secret-code__btn",
           "url_includes": "/baseinfo",
