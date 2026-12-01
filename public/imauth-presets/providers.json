@@ -75,11 +75,12 @@
         },
         {
           "text": {
-            "zh_CN": "发布应用：在「版本管理与发布」页点击「创建版本」，填写版本号与更新说明，可用范围选择需要的成员范围，提交发布（企业管理员审核通过后生效）",
-            "zh_HK": "發布應用：在「版本管理與發布」頁點擊「創建版本」，填寫版本號與更新說明，可用範圍選擇需要的成員範圍，提交發布（管理員審核通過後生效）",
-            "en_US": "Publish: on 'Versions & release' page click 'Create version', fill version number and notes, set availability scope, and submit for release (takes effect after admin approval)"
+            "zh_CN": "创建版本并发布：点击「创建版本」，填写版本号与更新说明，设置可用范围后提交发布——不发布应用将无法收发消息（连接状态会一直『连接建立中』）；需企业管理员审核通过后生效",
+            "zh_HK": "創建版本並發佈：點擊「創建版本」，填寫版本號與更新說明，設置可用範圍後提交發佈——不發佈應用將無法收發消息（連接狀態會一直『連接建立中』）；需企業管理員審核通過後生效",
+            "en_US": "Create a version and release: click 'Create version', fill in version number and notes, set availability, then submit — without a release the app cannot send/receive messages (connection status stays 'connecting'); it takes effect after admin approval"
           },
-          "url_includes": "/version"
+          "url_includes": "/version",
+          "highlight_selector": ".block-header__actions .ud__button--filled"
         },
         {
           "text": {
@@ -93,11 +94,11 @@
         },
         {
           "text": {
-            "zh_CN": "复制 App Secret：先点击小眼睛图标显示明文，再点击复制按钮；完成后将自动返回 TokenMate",
-            "zh_HK": "複製 App Secret：先點擊小眼睛圖標顯示明文，再點擊複製按鈕；完成後將自動返回 TokenMate",
-            "en_US": "Copy the App Secret: click the eye icon to reveal, then the copy button; you'll be returned to TokenMate automatically"
+            "zh_CN": "显示并复制 App Secret：先点击小眼睛图标显示明文，再点击复制按钮——点击复制即表示你授权 TokenMate 读取该凭证；完成后将自动返回 TokenMate",
+            "zh_HK": "顯示並複製 App Secret：先點擊小眼睛圖標顯示明文，再點擊複製按鈕——點擊複製即表示你授權 TokenMate 讀取該憑證；完成後將自動返回 TokenMate",
+            "en_US": "Reveal and copy the App Secret: click the eye icon to reveal it, then click the copy button — clicking copy means you authorize TokenMate to read this credential; you'll be returned to TokenMate automatically"
           },
-          "highlight_selector": ".auth-info__secret .secret-code__btn",
+          "highlight_selector": ".auth-info__secret .secret-code__btns span",
           "url_includes": "/baseinfo",
           "capture_id": "app_secret"
         }
