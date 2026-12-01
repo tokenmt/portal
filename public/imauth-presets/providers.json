@@ -66,9 +66,18 @@
         },
         {
           "text": {
-            "zh_CN": "开通权限：在搜索框逐个搜索并开通：im:message:send_as_bot（发送消息）、im:message.p2p.msg:readonly（接收单聊消息）、contact:contact.base:readonly（通讯录只读，组织架构同步必需）。如需 IM 内额度审批，另开通 approval 相关只读权限",
-            "zh_HK": "開通權限：在搜索框逐個搜索並開通：im:message:send_as_bot、im:message.p2p.msg:readonly、contact:contact.base:readonly（組織架構同步必需）。如需 IM 內額度審批，另開通 approval 相關只讀權限",
-            "en_US": "Grant scopes via the search box: im:message:send_as_bot, im:message.p2p.msg:readonly, contact:contact.base:readonly (required for org sync). For in-IM approvals, also enable approval readonly scopes"
+            "zh_CN": "开通权限：在搜索框逐个搜索并开通：im:message:send_as_bot（发送消息）、im:message.p2p.msg:readonly（接收单聊消息）。如需 IM 内额度审批，另开通 approval 相关只读权限",
+            "zh_HK": "開通權限：在搜索框逐個搜索並開通：im:message:send_as_bot、im:message.p2p.msg:readonly。如需 IM 內額度審批，另開通 approval 相關只讀權限",
+            "en_US": "Grant scopes via the search box: im:message:send_as_bot, im:message.p2p.msg:readonly. For in-IM approvals, also enable approval readonly scopes"
+          },
+          "highlight_selector": "input[placeholder*='im:chat:read']",
+          "url_includes": "/auth"
+        },
+        {
+          "text": {
+            "zh_CN": "开通通讯录权限：继续在搜索框搜索并开通 contact:contact.base:readonly（通讯录只读）——组织架构同步必需，未开通将无法拉取部门与成员，保存配置时会被拦下提示",
+            "zh_HK": "開通通訊錄權限：繼續在搜索框搜索並開通 contact:contact.base:readonly（通訊錄只讀）——組織架構同步必需，未開通將無法拉取部門與成員，保存配置時會被攔下提示",
+            "en_US": "Grant the contact scope: search for and enable contact:contact.base:readonly (contacts read-only) — required for org sync. Without it, departments and members cannot be fetched, and saving the config will be rejected"
           },
           "highlight_selector": "input[placeholder*='im:chat:read']",
           "url_includes": "/auth"
