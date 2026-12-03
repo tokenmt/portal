@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country_code": "MO",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "years": [
     {
       "year": 2026,
@@ -32,6 +32,37 @@
         { "date": "2026-12-22", "name": "冬至", "type": "holiday" },
         { "date": "2026-12-24", "name": "聖誕節前日", "type": "holiday" },
         { "date": "2026-12-25", "name": "聖誕節", "type": "holiday" }
+      ]
+    },
+    {
+      "year": 2027,
+      "entries": [
+        { "date": "2027-01-01", "name": "元旦", "type": "holiday" },
+        { "date": "2027-02-06", "name": "農曆正月初一", "type": "holiday" },
+        { "date": "2027-02-07", "name": "農曆正月初二", "type": "holiday" },
+        { "date": "2027-02-08", "name": "農曆正月初三", "type": "holiday" },
+        { "date": "2027-02-09", "name": "農曆正月初一的補假", "type": "holiday" },
+        { "date": "2027-02-10", "name": "農曆正月初二的補假", "type": "holiday" },
+        { "date": "2027-03-26", "name": "耶穌受難日", "type": "holiday" },
+        { "date": "2027-03-27", "name": "復活節前日", "type": "holiday" },
+        { "date": "2027-03-29", "name": "復活節前日的補假", "type": "holiday" },
+        { "date": "2027-04-05", "name": "清明節", "type": "holiday" },
+        { "date": "2027-05-01", "name": "勞動節", "type": "holiday" },
+        { "date": "2027-05-03", "name": "勞動節的補假", "type": "holiday" },
+        { "date": "2027-05-13", "name": "佛誕節", "type": "holiday" },
+        { "date": "2027-06-09", "name": "端午節", "type": "holiday" },
+        { "date": "2027-09-16", "name": "中秋節翌日", "type": "holiday" },
+        { "date": "2027-10-01", "name": "中華人民共和國國慶日", "type": "holiday" },
+        { "date": "2027-10-02", "name": "中華人民共和國國慶日翌日", "type": "holiday" },
+        { "date": "2027-10-04", "name": "中華人民共和國國慶日翌日的補假", "type": "holiday" },
+        { "date": "2027-10-08", "name": "重陽節", "type": "holiday" },
+        { "date": "2027-11-02", "name": "追思節", "type": "holiday" },
+        { "date": "2027-12-08", "name": "聖母無原罪瞻禮", "type": "holiday" },
+        { "date": "2027-12-20", "name": "澳門特別行政區成立紀念日", "type": "holiday" },
+        { "date": "2027-12-22", "name": "冬至", "type": "holiday" },
+        { "date": "2027-12-24", "name": "聖誕節前日", "type": "holiday" },
+        { "date": "2027-12-25", "name": "聖誕節", "type": "holiday" },
+        { "date": "2027-12-27", "name": "聖誕節的補假", "type": "holiday" }
       ]
     }
   ]
