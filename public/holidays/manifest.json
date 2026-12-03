@@ -1,9 +1,25 @@
 {
   "schema_version": 1,
   "countries": [
-    { "country_code": "CN", "version": "1.0.0" },
-    { "country_code": "HK", "version": "1.0.0" },
-    { "country_code": "MO", "version": "1.0.0" },
-    { "country_code": "TW", "version": "1.0.0" }
+    {
+      "country_code": "CN",
+      "version": "1.1.0",
+      "payload_sha256": "d3981d30b9d84feaea247911299241246021885d027b46f6adbf06e2dd9d4c4c"
+    },
+    {
+      "country_code": "HK",
+      "version": "1.1.0",
+      "payload_sha256": "f68a66ddb04a782bd71cc1b922cf4a9b901605e2d99b43dd78f225713a1692e1"
+    },
+    {
+      "country_code": "MO",
+      "version": "1.1.0",
+      "payload_sha256": "3fcb2650b06522b0c63f0fadf8734e896c78f4fbef17301c86b0894834c4b172"
+    },
+    {
+      "country_code": "TW",
+      "version": "1.1.0",
+      "payload_sha256": "b3c375d20f513d5b719452b3315904fe108fa98771467185e2a5da2b8b35a100"
+    }
   ]
 }
